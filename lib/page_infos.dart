@@ -10,7 +10,16 @@ class MyWidget extends StatelessWidget {
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
-          children: [Text('bienvenue sur la page infos !')],
+          children: [Text('bienvenue sur la page infos !'),
+          ElevatedButton(
+            onPressed:(){
+              Navigator.pop(context);
+            },
+            child:Text('page precedente'),
+          ),
+             
+          ],
+
         ),
       ),
     );
