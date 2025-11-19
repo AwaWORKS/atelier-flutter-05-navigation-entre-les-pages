@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
 
-
-
 class PageAccueil extends StatelessWidget {
   const PageAccueil({super.key});
 
@@ -9,7 +7,7 @@ class PageAccueil extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       home: Scaffold(
-        appBar: AppBar(title: Text('page acceuil')),
+        appBar: AppBar(title: Text('page acceuil ')),
         body: Center(
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
